@@ -1,7 +1,7 @@
 This section is dedicated to get the most basic out of the library as well as help you get started with the Library. Prerequisites as well as other helpful tips are found here.
 
 ## Part 1
-* [[Establish Connection|Establishing a connection]]
+* [[Establishing a connection|Establish Connection]]
 
 Establishing an active connection is the basics for any network communication. Thanks to the simplicity of the Network Library this problem is no longer a real problem. After going through this guide you should be able to initiate an active connection and have everything prepared for two way communication between the host and the client.
 
