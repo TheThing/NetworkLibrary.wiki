@@ -9,4 +9,4 @@ Network Library has the following features:
 * Supports bindable objects.
 * and lots more.
 
-For more information, head over to the [[Network Library]] section.
+For more information, head over to the [[Introduction]] section.
