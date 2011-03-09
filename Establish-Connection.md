@@ -16,7 +16,7 @@ INetwork ourNetworkConnection;
 
 Now that we have the basics up it's time to create our host/client.
 
-== Creating the Host/Client ==
+## Creating the Host/Client
 
 When initiating a connection you have to decide beforehand whether you are going to be host or client. If you are trying to create a client you initiate the INetwork like following:
 
