@@ -29,7 +29,6 @@ private void RunPropertyChanged(string name)
 }
 ```
 
-
 For each and every property that has a ''set'' property, we run the method we just created with the name of the property:
 
 ```csharp
@@ -44,7 +43,7 @@ public int SomeIntValue
 		RunPropertyChanged("SomeIntValue");
 	}
 }
-</source>
+```
 
 ## Registering bind-able objects
 
