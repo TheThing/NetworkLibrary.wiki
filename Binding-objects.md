@@ -1,4 +1,4 @@
-Binding objects into the NetworkLibrary is actually an easy task. When you register objects into the Network Library it automatically checks to see if it implements INotifyPropertyChanged. If the object does, then Network Library automatically listens on the object. The only task the programmer has to do, is make the object bindable to begin with. Once that's done, the only task left is to [[Registering Objects|Register]] it into the library. If you know how to make objects implement INotifyPropertyChanged and know how it works then you don't need to read the rest of this documentation
+Binding objects into the NetworkLibrary is actually an easy task. When you register objects into the Network Library it automatically checks to see if it implements INotifyPropertyChanged. If the object does, then Network Library automatically listens on the object. The only task the programmer has to do, is make the object bindable to begin with. Once that's done, the only task left is to [[Register|Registering Objects]] it into the library. If you know how to make objects implement INotifyPropertyChanged and know how it works then you don't need to read the rest of this documentation
 
 ## Creating bindable objects
 
@@ -29,7 +29,7 @@ private void RunPropertyChanged(string name)
 }
 ```
 
-For each and every property that has a ''set'' property, we run the method we just created with the name of the property:
+For each and every property that has a _set_ property, we run the method we just created with the name of the property:
 
 ```csharp
 private int _privateInt;
@@ -47,7 +47,7 @@ public int SomeIntValue
 
 ## Registering bind-able objects
 
-After you have made an object bindable, no other necessary actions are necessary. The only thing left to do for you is to [[Registering_Objects|register]] the object and the Network Library does the rest. No other actions are really necessary. The Network Library checks every object for supported type. Among those is the IValuePropertyChanged. If it encounters a supported object the Network Library does the supported action on it, in this case, Binding.
+After you have made an object bindable, no other necessary actions are necessary. The only thing left to do for you is to [[Register|Registering_Objects]] the object and the Network Library does the rest. No other actions are really necessary. The Network Library checks every object for supported type. Among those is the IValuePropertyChanged. If it encounters a supported object the Network Library does the supported action on it, in this case, Binding.
 
 For more information on how to register the object into the library, check the advanced section, [[Registering Objects]] article for more information.
 
