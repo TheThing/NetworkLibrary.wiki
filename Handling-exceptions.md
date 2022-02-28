@@ -55,4 +55,4 @@ static void theConnection_OnNotificationOccured(object source, string message)
 
 ## Final words
 
-Now that you know how to handle exceptions and get debugging information you can get head over to the next section, [[Handling Disconnections]].
+Now that you know how to handle exceptions and get debugging information you can get head over to the next section, [[Handling Disconnects]].
